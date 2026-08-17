@@ -1,0 +1,702 @@
+[
+  {
+    "app": "Salesforce",
+    "confidence": "high",
+    "prev_status": "unverified",
+    "new_status": "unverified",
+    "action": "accepted_unverified"
+  },
+  {
+    "app": "HubSpot",
+    "confidence": "high",
+    "prev_status": "unverified",
+    "new_status": "unverified",
+    "action": "accepted_unverified"
+  },
+  {
+    "app": "Pipedrive",
+    "confidence": "high",
+    "prev_status": "unverified",
+    "new_status": "unverified",
+    "action": "accepted_unverified"
+  },
+  {
+    "app": "Attio",
+    "confidence": "high",
+    "prev_status": "primary_docs_verified",
+    "new_status": "primary_docs_verified",
+    "action": "kept_as_verified"
+  },
+  {
+    "app": "Twenty",
+    "confidence": "high",
+    "prev_status": "primary_docs_verified",
+    "new_status": "primary_docs_verified",
+    "action": "kept_as_verified"
+  },
+  {
+    "app": "Podio",
+    "confidence": "high",
+    "prev_status": "unverified",
+    "new_status": "unverified",
+    "action": "accepted_unverified"
+  },
+  {
+    "app": "Zoho CRM",
+    "confidence": "high",
+    "prev_status": "primary_docs_verified",
+    "new_status": "primary_docs_verified",
+    "action": "kept_as_verified"
+  },
+  {
+    "app": "Close",
+    "confidence": "high",
+    "prev_status": "unverified",
+    "new_status": "unverified",
+    "action": "accepted_unverified"
+  },
+  {
+    "app": "Copper",
+    "confidence": "high",
+    "prev_status": "unverified",
+    "new_status": "unverified",
+    "action": "accepted_unverified"
+  },
+  {
+    "app": "DealCloud",
+    "confidence": "high",
+    "prev_status": "primary_docs_verified",
+    "new_status": "primary_docs_verified",
+    "action": "kept_as_verified"
+  },
+  {
+    "app": "Zendesk",
+    "confidence": "high",
+    "prev_status": "unverified",
+    "new_status": "unverified",
+    "action": "accepted_unverified"
+  },
+  {
+    "app": "Intercom",
+    "confidence": "high",
+    "prev_status": "unverified",
+    "new_status": "unverified",
+    "action": "accepted_unverified"
+  },
+  {
+    "app": "Freshdesk",
+    "confidence": "high",
+    "prev_status": "unverified",
+    "new_status": "unverified",
+    "action": "accepted_unverified"
+  },
+  {
+    "app": "Front",
+    "confidence": "high",
+    "prev_status": "primary_docs_verified",
+    "new_status": "primary_docs_verified",
+    "action": "kept_as_verified"
+  },
+  {
+    "app": "Pylon",
+    "confidence": "high",
+    "prev_status": "primary_docs_verified",
+    "new_status": "primary_docs_verified",
+    "action": "kept_as_verified"
+  },
+  {
+    "app": "LiveAgent",
+    "confidence": "high",
+    "prev_status": "unverified",
+    "new_status": "unverified",
+    "action": "accepted_unverified"
+  },
+  {
+    "app": "Plain",
+    "confidence": "high",
+    "prev_status": "unverified",
+    "new_status": "unverified",
+    "action": "accepted_unverified"
+  },
+  {
+    "app": "Help Scout",
+    "confidence": "high",
+    "prev_status": "unverified",
+    "new_status": "unverified",
+    "action": "accepted_unverified"
+  },
+  {
+    "app": "Gorgias",
+    "confidence": "high",
+    "prev_status": "primary_docs_verified",
+    "new_status": "primary_docs_verified",
+    "action": "kept_as_verified"
+  },
+  {
+    "app": "Gladly",
+    "confidence": "high",
+    "prev_status": "primary_docs_verified",
+    "new_status": "primary_docs_verified",
+    "action": "kept_as_verified"
+  },
+  {
+    "app": "Slack",
+    "confidence": "high",
+    "prev_status": "unverified",
+    "new_status": "unverified",
+    "action": "accepted_unverified"
+  },
+  {
+    "app": "Twilio",
+    "confidence": "high",
+    "prev_status": "unverified",
+    "new_status": "unverified",
+    "action": "accepted_unverified"
+  },
+  {
+    "app": "Zoho Cliq",
+    "confidence": "high",
+    "prev_status": "primary_docs_verified",
+    "new_status": "help_center_verified",
+    "action": "downgraded_to_match_evidence"
+  },
+  {
+    "app": "Lark (Larksuite)",
+    "confidence": "high",
+    "prev_status": "primary_docs_verified",
+    "new_status": "primary_docs_verified",
+    "action": "kept_as_verified"
+  },
+  {
+    "app": "Pumble",
+    "confidence": "high",
+    "prev_status": "unverified",
+    "new_status": "unverified",
+    "action": "accepted_unverified"
+  },
+  {
+    "app": "Discord",
+    "confidence": "high",
+    "prev_status": "unverified",
+    "new_status": "unverified",
+    "action": "accepted_unverified"
+  },
+  {
+    "app": "Telegram",
+    "confidence": "high",
+    "prev_status": "unverified",
+    "new_status": "unverified",
+    "action": "accepted_unverified"
+  },
+  {
+    "app": "WhatsApp Business",
+    "confidence": "high",
+    "prev_status": "primary_docs_verified",
+    "new_status": "primary_docs_verified",
+    "action": "kept_as_verified"
+  },
+  {
+    "app": "Aircall",
+    "confidence": "high",
+    "prev_status": "unverified",
+    "new_status": "unverified",
+    "action": "accepted_unverified"
+  },
+  {
+    "app": "Vonage",
+    "confidence": "high",
+    "prev_status": "unverified",
+    "new_status": "unverified",
+    "action": "accepted_unverified"
+  },
+  {
+    "app": "Google Ads",
+    "confidence": "high",
+    "prev_status": "primary_docs_verified",
+    "new_status": "primary_docs_verified",
+    "action": "kept_as_verified"
+  },
+  {
+    "app": "Meta Ads",
+    "confidence": "high",
+    "prev_status": "primary_docs_verified",
+    "new_status": "primary_docs_verified",
+    "action": "kept_as_verified"
+  },
+  {
+    "app": "LinkedIn Ads",
+    "confidence": "high",
+    "prev_status": "primary_docs_verified",
+    "new_status": "secondary_verified",
+    "action": "downgraded_to_match_evidence"
+  },
+  {
+    "app": "GoHighLevel",
+    "confidence": "high",
+    "prev_status": "primary_docs_verified",
+    "new_status": "primary_docs_verified",
+    "action": "kept_as_verified"
+  },
+  {
+    "app": "Mailchimp",
+    "confidence": "high",
+    "prev_status": "unverified",
+    "new_status": "unverified",
+    "action": "accepted_unverified"
+  },
+  {
+    "app": "Klaviyo",
+    "confidence": "high",
+    "prev_status": "unverified",
+    "new_status": "unverified",
+    "action": "accepted_unverified"
+  },
+  {
+    "app": "systeme.io",
+    "confidence": "high",
+    "prev_status": "unverified",
+    "new_status": "unverified",
+    "action": "accepted_unverified"
+  },
+  {
+    "app": "Pinterest",
+    "confidence": "high",
+    "prev_status": "unverified",
+    "new_status": "unverified",
+    "action": "accepted_unverified"
+  },
+  {
+    "app": "Threads (Meta)",
+    "confidence": "high",
+    "prev_status": "primary_docs_verified",
+    "new_status": "secondary_verified",
+    "action": "downgraded_to_match_evidence"
+  },
+  {
+    "app": "SendGrid",
+    "confidence": "high",
+    "prev_status": "unverified",
+    "new_status": "unverified",
+    "action": "accepted_unverified"
+  },
+  {
+    "app": "Shopify",
+    "confidence": "high",
+    "prev_status": "primary_docs_verified",
+    "new_status": "primary_docs_verified",
+    "action": "kept_as_verified"
+  },
+  {
+    "app": "WooCommerce",
+    "confidence": "high",
+    "prev_status": "unverified",
+    "new_status": "unverified",
+    "action": "accepted_unverified"
+  },
+  {
+    "app": "BigCommerce",
+    "confidence": "high",
+    "prev_status": "unverified",
+    "new_status": "unverified",
+    "action": "accepted_unverified"
+  },
+  {
+    "app": "Salesforce Commerce Cloud",
+    "confidence": "high",
+    "prev_status": "primary_docs_verified",
+    "new_status": "primary_docs_verified",
+    "action": "kept_as_verified"
+  },
+  {
+    "app": "Magento (Adobe Commerce)",
+    "confidence": "high",
+    "prev_status": "unverified",
+    "new_status": "unverified",
+    "action": "accepted_unverified"
+  },
+  {
+    "app": "Squarespace",
+    "confidence": "high",
+    "prev_status": "primary_docs_verified",
+    "new_status": "primary_docs_verified",
+    "action": "kept_as_verified"
+  },
+  {
+    "app": "Ecwid",
+    "confidence": "high",
+    "prev_status": "unverified",
+    "new_status": "unverified",
+    "action": "accepted_unverified"
+  },
+  {
+    "app": "Gumroad",
+    "confidence": "high",
+    "prev_status": "unverified",
+    "new_status": "unverified",
+    "action": "accepted_unverified"
+  },
+  {
+    "app": "Amazon Selling Partner",
+    "confidence": "high",
+    "prev_status": "primary_docs_verified",
+    "new_status": "primary_docs_verified",
+    "action": "kept_as_verified"
+  },
+  {
+    "app": "fanbasis",
+    "confidence": "high",
+    "prev_status": "primary_docs_verified",
+    "new_status": "primary_docs_verified",
+    "action": "kept_as_verified"
+  },
+  {
+    "app": "DataForSEO",
+    "confidence": "high",
+    "prev_status": "unverified",
+    "new_status": "unverified",
+    "action": "accepted_unverified"
+  },
+  {
+    "app": "SE Ranking",
+    "confidence": "high",
+    "prev_status": "primary_docs_verified",
+    "new_status": "primary_docs_verified",
+    "action": "kept_as_verified"
+  },
+  {
+    "app": "Ahrefs",
+    "confidence": "high",
+    "prev_status": "primary_docs_verified",
+    "new_status": "primary_docs_verified",
+    "action": "kept_as_verified"
+  },
+  {
+    "app": "MrScraper",
+    "confidence": "high",
+    "prev_status": "unverified",
+    "new_status": "unverified",
+    "action": "accepted_unverified"
+  },
+  {
+    "app": "Apify",
+    "confidence": "high",
+    "prev_status": "unverified",
+    "new_status": "unverified",
+    "action": "accepted_unverified"
+  },
+  {
+    "app": "Firecrawl",
+    "confidence": "high",
+    "prev_status": "unverified",
+    "new_status": "unverified",
+    "action": "accepted_unverified"
+  },
+  {
+    "app": "Bright Data",
+    "confidence": "high",
+    "prev_status": "unverified",
+    "new_status": "unverified",
+    "action": "accepted_unverified"
+  },
+  {
+    "app": "Sherlock",
+    "confidence": "high",
+    "prev_status": "unverified",
+    "new_status": "unverified",
+    "action": "accepted_unverified"
+  },
+  {
+    "app": "Waterfall.io",
+    "confidence": "high",
+    "prev_status": "primary_docs_verified",
+    "new_status": "primary_docs_verified",
+    "action": "kept_as_verified"
+  },
+  {
+    "app": "Clay",
+    "confidence": "high",
+    "prev_status": "primary_docs_verified",
+    "new_status": "secondary_verified",
+    "action": "downgraded_to_match_evidence"
+  },
+  {
+    "app": "GitHub",
+    "confidence": "high",
+    "prev_status": "unverified",
+    "new_status": "unverified",
+    "action": "accepted_unverified"
+  },
+  {
+    "app": "Vercel",
+    "confidence": "high",
+    "prev_status": "primary_docs_verified",
+    "new_status": "primary_docs_verified",
+    "action": "kept_as_verified"
+  },
+  {
+    "app": "Netlify",
+    "confidence": "high",
+    "prev_status": "unverified",
+    "new_status": "unverified",
+    "action": "accepted_unverified"
+  },
+  {
+    "app": "Cloudflare",
+    "confidence": "high",
+    "prev_status": "unverified",
+    "new_status": "unverified",
+    "action": "accepted_unverified"
+  },
+  {
+    "app": "Supabase",
+    "confidence": "high",
+    "prev_status": "unverified",
+    "new_status": "unverified",
+    "action": "accepted_unverified"
+  },
+  {
+    "app": "Neo4j",
+    "confidence": "high",
+    "prev_status": "unverified",
+    "new_status": "unverified",
+    "action": "accepted_unverified"
+  },
+  {
+    "app": "Snowflake",
+    "confidence": "high",
+    "prev_status": "primary_docs_verified",
+    "new_status": "help_center_verified",
+    "action": "downgraded_to_match_evidence"
+  },
+  {
+    "app": "MongoDB Atlas",
+    "confidence": "high",
+    "prev_status": "unverified",
+    "new_status": "unverified",
+    "action": "accepted_unverified"
+  },
+  {
+    "app": "Datadog",
+    "confidence": "high",
+    "prev_status": "unverified",
+    "new_status": "unverified",
+    "action": "accepted_unverified"
+  },
+  {
+    "app": "Sentry",
+    "confidence": "high",
+    "prev_status": "unverified",
+    "new_status": "unverified",
+    "action": "accepted_unverified"
+  },
+  {
+    "app": "Notion",
+    "confidence": "high",
+    "prev_status": "primary_docs_verified",
+    "new_status": "primary_docs_verified",
+    "action": "kept_as_verified"
+  },
+  {
+    "app": "Airtable",
+    "confidence": "high",
+    "prev_status": "unverified",
+    "new_status": "unverified",
+    "action": "accepted_unverified"
+  },
+  {
+    "app": "Linear",
+    "confidence": "high",
+    "prev_status": "unverified",
+    "new_status": "unverified",
+    "action": "accepted_unverified"
+  },
+  {
+    "app": "Jira",
+    "confidence": "high",
+    "prev_status": "unverified",
+    "new_status": "unverified",
+    "action": "accepted_unverified"
+  },
+  {
+    "app": "Asana",
+    "confidence": "high",
+    "prev_status": "unverified",
+    "new_status": "unverified",
+    "action": "accepted_unverified"
+  },
+  {
+    "app": "Monday.com",
+    "confidence": "high",
+    "prev_status": "unverified",
+    "new_status": "unverified",
+    "action": "accepted_unverified"
+  },
+  {
+    "app": "ClickUp",
+    "confidence": "high",
+    "prev_status": "unverified",
+    "new_status": "unverified",
+    "action": "accepted_unverified"
+  },
+  {
+    "app": "Coda",
+    "confidence": "high",
+    "prev_status": "unverified",
+    "new_status": "unverified",
+    "action": "accepted_unverified"
+  },
+  {
+    "app": "Smartsheet",
+    "confidence": "high",
+    "prev_status": "unverified",
+    "new_status": "unverified",
+    "action": "accepted_unverified"
+  },
+  {
+    "app": "Harvest",
+    "confidence": "high",
+    "prev_status": "primary_docs_verified",
+    "new_status": "primary_docs_verified",
+    "action": "kept_as_verified"
+  },
+  {
+    "app": "Stripe",
+    "confidence": "high",
+    "prev_status": "unverified",
+    "new_status": "unverified",
+    "action": "accepted_unverified"
+  },
+  {
+    "app": "Plaid",
+    "confidence": "high",
+    "prev_status": "primary_docs_verified",
+    "new_status": "primary_docs_verified",
+    "action": "kept_as_verified"
+  },
+  {
+    "app": "Binance",
+    "confidence": "high",
+    "prev_status": "unverified",
+    "new_status": "unverified",
+    "action": "accepted_unverified"
+  },
+  {
+    "app": "Paygent Connect",
+    "confidence": "high",
+    "prev_status": "primary_docs_verified",
+    "new_status": "primary_docs_verified",
+    "action": "kept_as_verified"
+  },
+  {
+    "app": "iPayX",
+    "confidence": "high",
+    "prev_status": "primary_docs_verified",
+    "new_status": "primary_docs_verified",
+    "action": "kept_as_verified"
+  },
+  {
+    "app": "QuickBooks",
+    "confidence": "high",
+    "prev_status": "unverified",
+    "new_status": "unverified",
+    "action": "accepted_unverified"
+  },
+  {
+    "app": "Xero",
+    "confidence": "high",
+    "prev_status": "unverified",
+    "new_status": "unverified",
+    "action": "accepted_unverified"
+  },
+  {
+    "app": "Brex",
+    "confidence": "high",
+    "prev_status": "unverified",
+    "new_status": "unverified",
+    "action": "accepted_unverified"
+  },
+  {
+    "app": "Ramp",
+    "confidence": "high",
+    "prev_status": "unverified",
+    "new_status": "unverified",
+    "action": "accepted_unverified"
+  },
+  {
+    "app": "PitchBook",
+    "confidence": "high",
+    "prev_status": "primary_docs_verified",
+    "new_status": "primary_docs_verified",
+    "action": "kept_as_verified"
+  },
+  {
+    "app": "NotebookLM",
+    "confidence": "high",
+    "prev_status": "primary_docs_verified",
+    "new_status": "secondary_verified",
+    "action": "downgraded_to_match_evidence"
+  },
+  {
+    "app": "Otter AI",
+    "confidence": "high",
+    "prev_status": "primary_docs_verified",
+    "new_status": "help_center_verified",
+    "action": "downgraded_to_match_evidence"
+  },
+  {
+    "app": "Fathom",
+    "confidence": "high",
+    "prev_status": "unverified",
+    "new_status": "unverified",
+    "action": "accepted_unverified"
+  },
+  {
+    "app": "Consensus",
+    "confidence": "high",
+    "prev_status": "primary_docs_verified",
+    "new_status": "primary_docs_verified",
+    "action": "kept_as_verified"
+  },
+  {
+    "app": "Reducto",
+    "confidence": "high",
+    "prev_status": "unverified",
+    "new_status": "unverified",
+    "action": "accepted_unverified"
+  },
+  {
+    "app": "Devin",
+    "confidence": "high",
+    "prev_status": "primary_docs_verified",
+    "new_status": "secondary_verified",
+    "action": "downgraded_to_match_evidence"
+  },
+  {
+    "app": "higgsfield",
+    "confidence": "high",
+    "prev_status": "primary_docs_verified",
+    "new_status": "primary_docs_verified",
+    "action": "kept_as_verified"
+  },
+  {
+    "app": "Mermaid CLI",
+    "confidence": "high",
+    "prev_status": "unverified",
+    "new_status": "unverified",
+    "action": "accepted_unverified"
+  },
+  {
+    "app": "YouTube Transcript",
+    "confidence": "high",
+    "prev_status": "unverified",
+    "new_status": "unverified",
+    "action": "accepted_unverified"
+  },
+  {
+    "app": "Grain",
+    "confidence": "high",
+    "prev_status": "primary_docs_verified",
+    "new_status": "help_center_verified",
+    "action": "downgraded_to_match_evidence"
+  }
+]

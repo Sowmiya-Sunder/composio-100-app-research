@@ -1,0 +1,109 @@
+{
+  "total_apps": 100,
+  "buildable_today": 88,
+  "buildable_today_pct": 88,
+  "access_model": {
+    "fully_self_serve": 74,
+    "admin_provisioning_required": 3,
+    "self_serve_with_approval": 5,
+    "enterprise_partner_gated": 7,
+    "paid_plan_required": 5,
+    "no_hosted_api": 2,
+    "existing_customer_required": 4
+  },
+  "mcp_status": {
+    "community": 16,
+    "official": 32,
+    "none_known": 50,
+    "preview": 1,
+    "unknown": 1
+  },
+  "blocker_category": {
+    "none": 71,
+    "other": 5,
+    "paid_plan": 8,
+    "partner_approval": 4,
+    "app_review": 3,
+    "existing_customer": 5,
+    "docs_unavailable": 2,
+    "no_hosted_api": 2
+  },
+  "verification_status": {
+    "unverified": 61,
+    "primary_docs_verified": 30,
+    "help_center_verified": 4,
+    "secondary_verified": 5
+  },
+  "api_type": {
+    "rest_and_graphql": 8,
+    "rest": 85,
+    "graphql": 3,
+    "grpc": 1,
+    "cli_only": 2,
+    "sql_api": 1
+  },
+  "auth_pattern": {
+    "oauth2_plus_key_or_token": 45,
+    "oauth2_only": 21,
+    "key_or_token_only": 30
+  },
+  "category_gating": {
+    "AI/Research": {
+      "total": 10,
+      "gated": 6,
+      "gated_pct": 60
+    },
+    "CRM": {
+      "total": 10,
+      "gated": 1,
+      "gated_pct": 10
+    },
+    "Communication": {
+      "total": 10,
+      "gated": 1,
+      "gated_pct": 10
+    },
+    "Data/SEO": {
+      "total": 10,
+      "gated": 2,
+      "gated_pct": 20
+    },
+    "Dev/Infra": {
+      "total": 10,
+      "gated": 0,
+      "gated_pct": 0
+    },
+    "Ecommerce": {
+      "total": 10,
+      "gated": 4,
+      "gated_pct": 40
+    },
+    "Finance": {
+      "total": 10,
+      "gated": 4,
+      "gated_pct": 40
+    },
+    "Marketing": {
+      "total": 10,
+      "gated": 4,
+      "gated_pct": 40
+    },
+    "Productivity": {
+      "total": 10,
+      "gated": 0,
+      "gated_pct": 0
+    },
+    "Support": {
+      "total": 10,
+      "gated": 2,
+      "gated_pct": 20
+    }
+  },
+  "mcp_official_or_community": 48,
+  "mcp_official": 32,
+  "mcp_community": 16,
+  "mcp_preview": 1,
+  "mcp_none_or_unknown": 51,
+  "verified_count": 39,
+  "unverified_count": 61
+}

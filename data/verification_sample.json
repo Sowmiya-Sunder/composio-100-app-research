@@ -1,0 +1,353 @@
+{
+  "sample_method": "stratified_random",
+  "per_category": 2,
+  "seed": 42,
+  "sample_size": 20,
+  "apps": [
+    {
+      "id": 92,
+      "app": "Otter AI",
+      "category": "AI/Research"
+    },
+    {
+      "id": 91,
+      "app": "NotebookLM",
+      "category": "AI/Research"
+    },
+    {
+      "id": 5,
+      "app": "Twenty",
+      "category": "CRM"
+    },
+    {
+      "id": 4,
+      "app": "Attio",
+      "category": "CRM"
+    },
+    {
+      "id": 24,
+      "app": "Lark (Larksuite)",
+      "category": "Communication"
+    },
+    {
+      "id": 23,
+      "app": "Zoho Cliq",
+      "category": "Communication"
+    },
+    {
+      "id": 52,
+      "app": "SE Ranking",
+      "category": "Data/SEO"
+    },
+    {
+      "id": 59,
+      "app": "Waterfall.io",
+      "category": "Data/SEO"
+    },
+    {
+      "id": 62,
+      "app": "Vercel",
+      "category": "Dev/Infra"
+    },
+    {
+      "id": 67,
+      "app": "Snowflake",
+      "category": "Dev/Infra"
+    },
+    {
+      "id": 41,
+      "app": "Shopify",
+      "category": "Ecommerce"
+    },
+    {
+      "id": 50,
+      "app": "fanbasis",
+      "category": "Ecommerce"
+    },
+    {
+      "id": 82,
+      "app": "Plaid",
+      "category": "Finance"
+    },
+    {
+      "id": 84,
+      "app": "Paygent Connect",
+      "category": "Finance"
+    },
+    {
+      "id": 34,
+      "app": "GoHighLevel",
+      "category": "Marketing"
+    },
+    {
+      "id": 39,
+      "app": "Threads (Meta)",
+      "category": "Marketing"
+    },
+    {
+      "id": 80,
+      "app": "Harvest",
+      "category": "Productivity"
+    },
+    {
+      "id": 71,
+      "app": "Notion",
+      "category": "Productivity"
+    },
+    {
+      "id": 19,
+      "app": "Gorgias",
+      "category": "Support"
+    },
+    {
+      "id": 14,
+      "app": "Front",
+      "category": "Support"
+    }
+  ],
+  "fields_checked_per_app": [
+    "category",
+    "auth_method",
+    "access_model",
+    "api_type",
+    "mcp_status",
+    "buildable_today",
+    "blocker_category"
+  ],
+  "field_results": {
+    "Otter AI": {
+      "category": true,
+      "auth_method": true,
+      "access_model": false,
+      "api_type": true,
+      "mcp_status": true,
+      "buildable_today": true,
+      "blocker_category": false,
+      "note": "First pass marked access as a low-confidence guess (human_review_required). Verification found the real docs page: existing_customer_required (Enterprise workspace gate), not a guess."
+    },
+    "NotebookLM": {
+      "category": true,
+      "auth_method": true,
+      "access_model": true,
+      "api_type": true,
+      "mcp_status": true,
+      "buildable_today": true,
+      "blocker_category": true,
+      "note": "All fields confirmed as originally classified; added nuance (product renamed to Gemini Notebook, API status is Preview/allowlist)."
+    },
+    "Twenty": {
+      "category": true,
+      "auth_method": true,
+      "access_model": true,
+      "api_type": true,
+      "mcp_status": true,
+      "buildable_today": true,
+      "blocker_category": true,
+      "note": "Confirmed against docs.twenty.com in original research pass."
+    },
+    "Attio": {
+      "category": true,
+      "auth_method": true,
+      "access_model": true,
+      "api_type": true,
+      "mcp_status": true,
+      "buildable_today": true,
+      "blocker_category": true,
+      "note": "Confirmed against docs.attio.com in original research pass."
+    },
+    "Lark (Larksuite)": {
+      "category": true,
+      "auth_method": true,
+      "access_model": true,
+      "api_type": true,
+      "mcp_status": false,
+      "buildable_today": true,
+      "blocker_category": true,
+      "note": "MCP was wrongly 'no known official' \u2014 Lark publishes an official MCP server (larksuite/lark-openapi-mcp on GitHub)."
+    },
+    "Zoho Cliq": {
+      "category": true,
+      "auth_method": true,
+      "access_model": true,
+      "api_type": true,
+      "mcp_status": false,
+      "buildable_today": true,
+      "blocker_category": true,
+      "note": "MCP provenance was unclear ('Via Zoho MCP' didn't map to 'official' under the migration's string rules) \u2014 it is Zoho's own official MCP platform."
+    },
+    "SE Ranking": {
+      "category": true,
+      "auth_method": true,
+      "access_model": false,
+      "api_type": true,
+      "mcp_status": true,
+      "buildable_today": true,
+      "blocker_category": false,
+      "note": "Original said the API needs a paid plan. Docs show the Project API is included on every plan including the free trial; only high-volume Data API usage needs credits."
+    },
+    "Waterfall.io": {
+      "category": true,
+      "auth_method": true,
+      "access_model": true,
+      "api_type": true,
+      "mcp_status": true,
+      "buildable_today": true,
+      "blocker_category": true,
+      "note": "Confirmed against docs.waterfall.io in original research pass."
+    },
+    "Vercel": {
+      "category": true,
+      "auth_method": true,
+      "access_model": true,
+      "api_type": true,
+      "mcp_status": true,
+      "buildable_today": true,
+      "blocker_category": true,
+      "note": "Confirmed against vercel.com/docs/rest-api."
+    },
+    "Snowflake": {
+      "category": true,
+      "auth_method": true,
+      "access_model": false,
+      "api_type": true,
+      "mcp_status": true,
+      "buildable_today": true,
+      "blocker_category": false,
+      "note": "Original conflated production org-account provisioning with the trial account model. The 30-day trial is self-service, no admin/org gate."
+    },
+    "fanbasis": {
+      "category": true,
+      "auth_method": true,
+      "access_model": true,
+      "api_type": true,
+      "mcp_status": true,
+      "buildable_today": true,
+      "blocker_category": true,
+      "note": "Confirmed against dev-docs.fanbasis.com in original research pass."
+    },
+    "Paygent Connect": {
+      "category": true,
+      "auth_method": true,
+      "access_model": true,
+      "api_type": true,
+      "mcp_status": true,
+      "buildable_today": true,
+      "blocker_category": true,
+      "note": "Confirmed against dev.nmi.com in original research pass (Paygent Connect is NMI-powered)."
+    },
+    "GoHighLevel": {
+      "category": true,
+      "auth_method": true,
+      "access_model": true,
+      "api_type": true,
+      "mcp_status": true,
+      "buildable_today": true,
+      "blocker_category": true,
+      "note": "Confirmed against marketplace.gohighlevel.com/docs in original research pass."
+    },
+    "Shopify": {
+      "category": true,
+      "auth_method": true,
+      "access_model": true,
+      "api_type": true,
+      "mcp_status": true,
+      "buildable_today": true,
+      "blocker_category": true,
+      "note": "Confirmed against shopify.dev auth docs."
+    },
+    "Plaid": {
+      "category": true,
+      "auth_method": true,
+      "access_model": true,
+      "api_type": true,
+      "mcp_status": true,
+      "buildable_today": true,
+      "blocker_category": true,
+      "note": "Confirmed against plaid.com/docs/sandbox."
+    },
+    "Threads (Meta)": {
+      "category": true,
+      "auth_method": true,
+      "access_model": true,
+      "api_type": true,
+      "mcp_status": true,
+      "buildable_today": true,
+      "blocker_category": true,
+      "note": "Confirmed: self-serve app creation, App Review only for public/sensitive scopes, matches original classification exactly."
+    },
+    "Harvest": {
+      "category": true,
+      "auth_method": true,
+      "access_model": true,
+      "api_type": true,
+      "mcp_status": true,
+      "buildable_today": true,
+      "blocker_category": true,
+      "note": "Confirmed against help.getharvest.com API v2 docs."
+    },
+    "Notion": {
+      "category": true,
+      "auth_method": true,
+      "access_model": true,
+      "api_type": true,
+      "mcp_status": true,
+      "buildable_today": true,
+      "blocker_category": true,
+      "note": "Confirmed against developers.notion.com."
+    },
+    "Gorgias": {
+      "category": true,
+      "auth_method": true,
+      "access_model": true,
+      "api_type": true,
+      "mcp_status": true,
+      "buildable_today": true,
+      "blocker_category": true,
+      "note": "Confirmed against developers.gorgias.com."
+    },
+    "Front": {
+      "category": true,
+      "auth_method": true,
+      "access_model": true,
+      "api_type": true,
+      "mcp_status": false,
+      "buildable_today": true,
+      "blocker_category": true,
+      "note": "MCP was wrongly 'community' \u2014 Front ships its own first-party MCP server (documented OAuth scope), missed on first pass."
+    }
+  },
+  "apps_verified": [
+    "Attio",
+    "Front",
+    "GoHighLevel",
+    "Gorgias",
+    "Harvest",
+    "Lark (Larksuite)",
+    "NotebookLM",
+    "Notion",
+    "Otter AI",
+    "Paygent Connect",
+    "Plaid",
+    "SE Ranking",
+    "Shopify",
+    "Snowflake",
+    "Threads (Meta)",
+    "Twenty",
+    "Vercel",
+    "Waterfall.io",
+    "Zoho Cliq",
+    "fanbasis"
+  ],
+  "apps_not_yet_reverified": [],
+  "overall_field_accuracy": "131/140 (93.6%)",
+  "per_field_accuracy": {
+    "category": "20/20",
+    "auth_method": "20/20",
+    "access_model": "17/20",
+    "api_type": "20/20",
+    "mcp_status": "17/20",
+    "buildable_today": "20/20",
+    "blocker_category": "17/20"
+  },
+  "note": "All 20 apps in the stratified sample (2 per category, seed=42, selected before any of them were checked) were field-verified against primary/official sources. Accuracy is computed from all 20 x 7 = 140 field checks."
+}

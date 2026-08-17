@@ -1,0 +1,118 @@
+[
+  {
+    "app": "Ahrefs",
+    "before": {
+      "access_model": "enterprise_partner_gated",
+      "buildable": false,
+      "blocker": "partner_approval"
+    },
+    "after": {
+      "access_model": "paid_plan_required",
+      "buildable": true,
+      "blocker": "paid_plan"
+    },
+    "reason": "First pass reflected the pre-2026 Ahrefs API model (Enterprise-only). Ahrefs opened API access to the Lite tier in 2026; missed on first pass, caught on re-verification."
+  },
+  {
+    "app": "Snowflake",
+    "before": {
+      "access_model": "admin_provisioning_required",
+      "buildable": true,
+      "blocker": "existing_customer"
+    },
+    "after": {
+      "access_model": "fully_self_serve",
+      "buildable": true,
+      "blocker": "none"
+    },
+    "reason": "Original classification conflated Snowflake's production org-provisioning model with its trial account model. The trial used for toolkit dev is self-serve; admin provisioning is a production-account concern, not a trial-account one."
+  },
+  {
+    "app": "Devin",
+    "before": {
+      "access_model": "paid_plan_required",
+      "blocker": "existing_customer"
+    },
+    "after": {
+      "access_model": "paid_plan_required",
+      "blocker": "paid_plan"
+    },
+    "reason": "'Gated' was the wrong category \u2014 API access needs a paid plan bought by card, no approval process. paid_plan_required, not existing_customer_required."
+  },
+  {
+    "app": "Otter AI",
+    "before": {
+      "access_model": "enterprise_partner_gated",
+      "mcp_status": "unknown",
+      "status": "unverified"
+    },
+    "after": {
+      "access_model": "existing_customer_required",
+      "mcp_status": "unknown",
+      "status": "primary_docs_verified"
+    },
+    "reason": "Not a wrong answer being fixed \u2014 a 'we don't know' being resolved with real evidence found on re-verification."
+  },
+  {
+    "app": "Consensus",
+    "before": {
+      "access_model": "enterprise_partner_gated"
+    },
+    "after": {
+      "access_model": "enterprise_partner_gated"
+    },
+    "reason": "Name-collision catch, not a factual reversal: most generic search results for this app name describe a different company. Confirmed the real consensus.app has an application-only API, matching the original directional guess but now with a citation."
+  },
+  {
+    "app": "Lark (Larksuite)",
+    "before": {
+      "mcp_status": "none_known"
+    },
+    "after": {
+      "mcp_status": "official"
+    },
+    "reason": "Missed an official MCP server that exists directly in the vendor's GitHub org."
+  },
+  {
+    "app": "Zoho Cliq",
+    "before": {
+      "mcp_status": "community"
+    },
+    "after": {
+      "mcp_status": "official"
+    },
+    "reason": "String-matching migration rule was too literal \u2014 'Via Zoho MCP' is official but doesn't contain the word 'official'."
+  },
+  {
+    "app": "SE Ranking",
+    "before": {
+      "access_model": "paid_plan_required",
+      "blocker": "paid_plan"
+    },
+    "after": {
+      "access_model": "fully_self_serve",
+      "blocker": "none"
+    },
+    "reason": "SE Ranking actually has two APIs (Project API, free on all plans; Data API, credit-metered). First pass only saw the credit-metered one and generalized 'paid plan required' to the whole product."
+  },
+  {
+    "app": "Front",
+    "before": {
+      "mcp_status": "community"
+    },
+    "after": {
+      "mcp_status": "official"
+    },
+    "reason": "Missed that Front ships its own first-party MCP server; original research found only a community one."
+  },
+  {
+    "app": "Zoho CRM",
+    "before": {
+      "mcp_status": "unknown"
+    },
+    "after": {
+      "mcp_status": "official"
+    },
+    "reason": "Same string-matching gap as Zoho Cliq \u2014 'Yes (Zoho MCP)' is official but the migration rule required the literal word 'official' to classify it that way."
+  }
+]
